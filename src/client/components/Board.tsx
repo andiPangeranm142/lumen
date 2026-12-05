@@ -222,17 +222,14 @@ export const BoardView = ({
         className={`pointer-events-none absolute inset-0 h-full w-full ${solved ? 'animate-beam-shimmer' : ''}`}
         aria-hidden="true"
       >
-        <defs>
-          <filter id="beam-glow" x="-20%" y="-20%" width="140%" height="140%">
-            <feGaussianBlur stdDeviation="6" result="blur" />
-            <feMerge>
-              <feMergeNode in="blur" />
-              <feMergeNode in="SourceGraphic" />
-            </feMerge>
-          </filter>
-        </defs>
         {segments.map((segment, index) => (
-          <g key={index} filter="url(#beam-glow)">
+          // NOTE: no SVG filter here on purpose. A glow filter
+          // (feGaussianBlur + feMerge) on the group made the whole beam
+          // invisible in Chromium (verified by pixel count: 88 amber px
+          // with the filter vs 1523 px without it, same solved board).
+          // The 10px/0.3-opacity line IS the glow halo; the 3.5px line
+          // is the core. Do not re-add a filter without a pixel check.
+          <g key={index}>
             <line
               x1={center(segment.x1)}
               y1={center(segment.y1)}

@@ -282,7 +282,7 @@ try {
     await cell(page, first.x, first.y).click();
     await page.waitForTimeout(500);
     const beamLines = await page
-      .locator('div[role="group"] svg line')
+      .locator('div[role="group"] svg[viewBox="0 0 600 600"] line')
       .count();
     check(
       'A13 placing a mirror draws the beam',
@@ -626,7 +626,7 @@ try {
     check('C4 practice board has empty cells', (await emptyCell.count()) === 1);
     await emptyCell.click();
     await page.waitForTimeout(500);
-    const beamLines = await page.locator('div[role="group"] svg line').count();
+    const beamLines = await page.locator('div[role="group"] svg[viewBox="0 0 600 600"] line').count();
     check('C5 placing a mirror draws the beam in practice', beamLines > 0, `lines=${beamLines}`);
     const backBtn = page.locator('button', { hasText: /Back to today/i });
     check('C6 back-to-today button present', (await backBtn.count()) === 1);
