@@ -1,0 +1,1 @@
+{"compilerOptions":{"outDir":"../dist/types/tools","rootDir":"..","tsBuildInfoFile":"../dist/types/tools/tsconfig.vite.tsbuildinfo","types":["node"]},"extends":"./tsconfig.base.json","include":["../vite.config.ts"]}

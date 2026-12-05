@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en" class="h-full">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="data:," />
+    <title>Lumen — The Daily Lightworks</title>
+    <style>
+      /* Pre-mount placeholder: plain CSS on purpose — Tailwind loads with
+         the JS bundle, so it cannot style this. React replaces #root's
+         children when it mounts. */
+      .lumen-boot {
+        display: flex;
+        min-height: 100vh;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 16px;
+        background: #062a2e;
+        color: #eaf6f4;
+        font-family: system-ui, -apple-system, sans-serif;
+        text-align: center;
+        padding: 24px;
+      }
+      .lumen-boot h1 {
+        margin: 0;
+        font-size: 28px;
+        font-weight: 700;
+        letter-spacing: 0.18em;
+      }
+      .lumen-boot p {
+        margin: 0;
+        font-size: 16px;
+        color: #9cc3be;
+      }
+      .lumen-spinner {
+        width: 36px;
+        height: 36px;
+        border-radius: 50%;
+        border: 4px solid #1e5a61;
+        border-top-color: #22d3ee;
+        animation: lumen-spin 1s linear infinite;
+      }
+      @keyframes lumen-spin {
+        to {
+          transform: rotate(360deg);
+        }
+      }
+    </style>
+  </head>
+  <body class="h-full">
+    <div id="root" class="h-full">
+      <div class="lumen-boot">
+        <h1>LUMEN</h1>
+        <div class="lumen-spinner" aria-hidden="true"></div>
+        <p>One board. One beam. Three crystals.</p>
+      </div>
+    </div>
+    <script type="module" src="splash.tsx"></script>
+  </body>
+</html>
