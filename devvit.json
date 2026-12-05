@@ -1,1 +1,64 @@
-{"$schema":"https://developers.reddit.com/schema/config-file.v1.json","dev":{"subreddit":"LumenDaily"},"menu":{"items":[{"description":"Lumen — The Daily Lightworks","endpoint":"/internal/menu/post-create","forUserType":"moderator","label":"Create a new post","location":"subreddit"},{"description":"Remove duplicate Lumen posts for today, keeping the newest one","endpoint":"/internal/menu/remove-duplicate","forUserType":"moderator","label":"Remove duplicate post","location":"subreddit"}]},"name":"lumen","permissions":{"journeys":true,"reddit":{"asUser":["SUBMIT_COMMENT"]}},"post":{"dir":"dist/client","entrypoints":{"default":{"entry":"splash.html","inline":true},"game":{"entry":"game.html"}}},"scheduler":{"tasks":{"daily-post":{"cron":"0 0 * * *","endpoint":"/internal/scheduler/daily-post"}}},"scripts":{"build":"vite build","dev":"vite build --watch"},"server":{"dir":"dist/server","entry":"index.cjs"},"triggers":{"onAppInstall":"/internal/triggers/on-app-install"}}
+{
+  "$schema": "https://developers.reddit.com/schema/config-file.v1.json",
+  "dev": {
+    "subreddit": "DailyLumen"
+  },
+  "menu": {
+    "items": [
+      {
+        "description": "Lumen \u2014 The Daily Lightworks",
+        "endpoint": "/internal/menu/post-create",
+        "forUserType": "moderator",
+        "label": "Create a new post",
+        "location": "subreddit"
+      },
+      {
+        "description": "Remove duplicate Lumen posts for today, keeping the newest one",
+        "endpoint": "/internal/menu/remove-duplicate",
+        "forUserType": "moderator",
+        "label": "Remove duplicate post",
+        "location": "subreddit"
+      }
+    ]
+  },
+  "name": "daily-lumen",
+  "permissions": {
+    "journeys": true,
+    "reddit": {
+      "asUser": [
+        "SUBMIT_COMMENT"
+      ]
+    }
+  },
+  "post": {
+    "dir": "dist/client",
+    "entrypoints": {
+      "default": {
+        "entry": "splash.html",
+        "inline": true
+      },
+      "game": {
+        "entry": "game.html"
+      }
+    }
+  },
+  "scheduler": {
+    "tasks": {
+      "daily-post": {
+        "cron": "0 0 * * *",
+        "endpoint": "/internal/scheduler/daily-post"
+      }
+    }
+  },
+  "scripts": {
+    "build": "vite build",
+    "dev": "vite build --watch"
+  },
+  "server": {
+    "dir": "dist/server",
+    "entry": "index.cjs"
+  },
+  "triggers": {
+    "onAppInstall": "/internal/triggers/on-app-install"
+  }
+}
