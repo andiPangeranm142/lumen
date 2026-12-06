@@ -29,7 +29,7 @@
  */
 import type { PlayerStats } from './api';
 
-/** Daily difficulty: Calm 0-16, Brisk 17-33, Wild 34-49 in the cycle. */
+/** Daily difficulty: interleaved Calm, Brisk, Wild by dayInCycle % 3. */
 export type Difficulty = 'calm' | 'brisk' | 'wild';
 
 /** Day 1 of the game. Game numbers count up from here. */
@@ -221,14 +221,17 @@ export const dayInCycleForDate = (date: string): number =>
   ROTATION_DAYS;
 
 /**
- * Difficulty for a day inside the cycle: Calm 0-16, Brisk 17-33, Wild
- * 34-49 — 17 / 17 / 16.
+ * Difficulty for a day inside the cycle: Calm, Brisk, Wild interleaved
+ * by dayInCycle % 3 — 17 / 17 / 16 over the 50-day rotation, so every
+ * three-day stretch shows all three bands instead of front-loading
+ * 17 Calm days.
  */
 export const difficultyForDayInCycle = (dayInCycle: number): Difficulty => {
-  if (dayInCycle <= 16) {
+  const remainder = ((dayInCycle % 3) + 3) % 3;
+  if (remainder === 0) {
     return 'calm';
   }
-  if (dayInCycle <= 33) {
+  if (remainder === 1) {
     return 'brisk';
   }
   return 'wild';

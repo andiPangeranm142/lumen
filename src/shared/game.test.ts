@@ -23,6 +23,7 @@ const {
   isPerfectSolve,
   nextStreak,
   orientationForTurn,
+  parRangeFor,
   reflect,
   scoreForSolve,
   solveBoard,
@@ -385,12 +386,7 @@ test('all 50 rotation days are solvable with par in range and distinct boards', 
     });
     assert.ok(board !== undefined, `cycle ${cycle}: no board generated`);
     assert.ok(board.par !== undefined, `cycle ${cycle}: no par`);
-    const range =
-      cycle <= 16
-        ? { min: 2, max: 3 }
-        : cycle <= 33
-          ? { min: 3, max: 4 }
-          : { min: 4, max: 6 };
+    const range = parRangeFor(board.difficulty);
     assert.ok(
       board.par >= range.min && board.par <= range.max,
       `cycle ${cycle} (${board.difficulty}): par ${board.par} outside ${range.min}-${range.max}`
@@ -410,8 +406,20 @@ test('all 50 rotation days are solvable with par in range and distinct boards', 
   }
   assert.equal(signatures.size, ROTATION_DAYS);
   // Par spread: every difficulty actually uses more than one par value.
-  const calmPars = new Set(pars.slice(0, 17));
-  const briskPars = new Set(pars.slice(17, 34));
-  const wildPars = new Set(pars.slice(34, 50));
-  assert.ok(calmPars.size >= 1 && briskPars.size >= 1 && wildPars.size >= 1);
+  // Bands interleave (cycle % 3), so group by difficulty, not by slice.
+  const parsByDifficulty: Record<Difficulty, Set<number>> = {
+    calm: new Set(),
+    brisk: new Set(),
+    wild: new Set(),
+  };
+  for (let cycle = 0; cycle < ROTATION_DAYS; cycle++) {
+    parsByDifficulty[difficultyForDayInCycle(cycle)].add(
+      pars[cycle] as number
+    );
+  }
+  assert.ok(
+    parsByDifficulty.calm.size >= 1 &&
+      parsByDifficulty.brisk.size >= 1 &&
+      parsByDifficulty.wild.size >= 1
+  );
 });

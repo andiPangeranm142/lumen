@@ -66,51 +66,66 @@ export const ROTATION: Board[] = [
     "date": "2026-12-07",
     "gameNumber": 2,
     "dayInCycle": 1,
-    "difficulty": "calm",
+    "difficulty": "brisk",
     "sources": [
       {
         "x": 0,
-        "y": 1,
-        "dir": "right",
-        "color": "amber"
+        "y": 5,
+        "dir": "up",
+        "color": "magenta"
       }
     ],
     "crystals": [
       {
-        "x": 3,
+        "x": 0,
         "y": 1,
         "color": "amber"
       },
       {
-        "x": 4,
-        "y": 2,
+        "x": 1,
+        "y": 0,
         "color": "amber"
       },
       {
-        "x": 2,
-        "y": 5,
+        "x": 1,
+        "y": 2,
         "color": "amber"
       }
     ],
     "blockers": [
       {
-        "x": 0,
-        "y": 5
+        "x": 3,
+        "y": 2
+      },
+      {
+        "x": 5,
+        "y": 0
       }
     ],
     "splitter": undefined,
-    "filters": [],
+    "filters": [
+      {
+        "x": 0,
+        "y": 3,
+        "color": "amber"
+      }
+    ],
     "inventory": 5,
-    "par": 2,
+    "par": 3,
     "optimal": [
       {
-        "x": 4,
-        "y": 1,
+        "x": 0,
+        "y": 0,
+        "orientation": "/"
+      },
+      {
+        "x": 2,
+        "y": 0,
         "orientation": "\\"
       },
       {
-        "x": 4,
-        "y": 5,
+        "x": 2,
+        "y": 2,
         "orientation": "/"
       }
     ]
@@ -119,10 +134,16 @@ export const ROTATION: Board[] = [
     "date": "2026-12-08",
     "gameNumber": 3,
     "dayInCycle": 2,
-    "difficulty": "calm",
+    "difficulty": "wild",
     "sources": [
       {
-        "x": 2,
+        "x": 0,
+        "y": 0,
+        "dir": "right",
+        "color": "cyan"
+      },
+      {
+        "x": 4,
         "y": 5,
         "dir": "up",
         "color": "magenta"
@@ -131,40 +152,71 @@ export const ROTATION: Board[] = [
     "crystals": [
       {
         "x": 2,
-        "y": 2,
-        "color": "magenta"
+        "y": 1,
+        "color": "cyan"
       },
       {
         "x": 1,
-        "y": 0,
-        "color": "magenta"
+        "y": 2,
+        "color": "cyan"
       },
       {
         "x": 0,
-        "y": 4,
-        "color": "magenta"
+        "y": 3,
+        "color": "amber"
       }
     ],
     "blockers": [
       {
-        "x": 4,
+        "x": 2,
+        "y": 4
+      },
+      {
+        "x": 2,
         "y": 5
+      },
+      {
+        "x": 5,
+        "y": 5
+      },
+      {
+        "x": 5,
+        "y": 3
       }
     ],
-    "splitter": undefined,
-    "filters": [],
-    "inventory": 5,
-    "par": 2,
-    "optimal": [
+    "splitter": {
+      "x": 0,
+      "y": 4
+    },
+    "filters": [
       {
         "x": 0,
-        "y": 0,
-        "orientation": "/"
-      },
+        "y": 2,
+        "color": "amber"
+      }
+    ],
+    "inventory": 6,
+    "par": 4,
+    "optimal": [
       {
         "x": 2,
         "y": 0,
         "orientation": "\\"
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "orientation": "/"
+      },
+      {
+        "x": 4,
+        "y": 1,
+        "orientation": "\\"
+      },
+      {
+        "x": 2,
+        "y": 2,
+        "orientation": "/"
       }
     ]
   },
@@ -225,7 +277,7 @@ export const ROTATION: Board[] = [
     "date": "2026-12-10",
     "gameNumber": 5,
     "dayInCycle": 4,
-    "difficulty": "calm",
+    "difficulty": "brisk",
     "sources": [
       {
         "x": 4,
@@ -251,8 +303,20 @@ export const ROTATION: Board[] = [
         "color": "amber"
       }
     ],
-    "blockers": [],
-    "splitter": undefined,
+    "blockers": [
+      {
+        "x": 5,
+        "y": 0
+      },
+      {
+        "x": 5,
+        "y": 1
+      }
+    ],
+    "splitter": {
+      "x": 2,
+      "y": 2
+    },
     "filters": [],
     "inventory": 5,
     "par": 3,
@@ -278,25 +342,31 @@ export const ROTATION: Board[] = [
     "date": "2026-12-11",
     "gameNumber": 6,
     "dayInCycle": 5,
-    "difficulty": "calm",
+    "difficulty": "wild",
     "sources": [
       {
+        "x": 4,
+        "y": 5,
+        "dir": "up",
+        "color": "magenta"
+      },
+      {
         "x": 5,
-        "y": 4,
+        "y": 3,
         "dir": "left",
-        "color": "amber"
+        "color": "cyan"
       }
     ],
     "crystals": [
       {
-        "x": 2,
-        "y": 4,
-        "color": "amber"
+        "x": 4,
+        "y": 2,
+        "color": "magenta"
       },
       {
-        "x": 0,
+        "x": 5,
         "y": 1,
-        "color": "amber"
+        "color": "magenta"
       },
       {
         "x": 1,
@@ -304,20 +374,66 @@ export const ROTATION: Board[] = [
         "color": "amber"
       }
     ],
-    "blockers": [],
-    "splitter": undefined,
-    "filters": [],
-    "inventory": 5,
-    "par": 2,
-    "optimal": [
+    "blockers": [
       {
         "x": 0,
-        "y": 0,
-        "orientation": "/"
+        "y": 0
       },
       {
         "x": 0,
-        "y": 4,
+        "y": 5
+      },
+      {
+        "x": 1,
+        "y": 4
+      },
+      {
+        "x": 1,
+        "y": 2
+      }
+    ],
+    "splitter": {
+      "x": 2,
+      "y": 0
+    },
+    "filters": [
+      {
+        "x": 3,
+        "y": 0,
+        "color": "amber"
+      },
+      {
+        "x": 4,
+        "y": 0,
+        "color": "amber"
+      }
+    ],
+    "inventory": 7,
+    "par": 5,
+    "optimal": [
+      {
+        "x": 4,
+        "y": 3,
+        "orientation": "\\"
+      },
+      {
+        "x": 3,
+        "y": 3,
+        "orientation": "\\"
+      },
+      {
+        "x": 3,
+        "y": 2,
+        "orientation": "/"
+      },
+      {
+        "x": 5,
+        "y": 2,
+        "orientation": "/"
+      },
+      {
+        "x": 5,
+        "y": 0,
         "orientation": "\\"
       }
     ]
@@ -374,29 +490,29 @@ export const ROTATION: Board[] = [
     "date": "2026-12-13",
     "gameNumber": 8,
     "dayInCycle": 7,
-    "difficulty": "calm",
+    "difficulty": "brisk",
     "sources": [
       {
         "x": 5,
-        "y": 1,
+        "y": 2,
         "dir": "left",
         "color": "magenta"
       }
     ],
     "crystals": [
       {
-        "x": 2,
+        "x": 3,
         "y": 1,
         "color": "magenta"
       },
       {
-        "x": 0,
-        "y": 4,
+        "x": 2,
+        "y": 0,
         "color": "magenta"
       },
       {
-        "x": 3,
-        "y": 5,
+        "x": 0,
+        "y": 3,
         "color": "magenta"
       }
     ],
@@ -404,21 +520,33 @@ export const ROTATION: Board[] = [
       {
         "x": 3,
         "y": 3
+      },
+      {
+        "x": 5,
+        "y": 0
       }
     ],
-    "splitter": undefined,
+    "splitter": {
+      "x": 1,
+      "y": 0
+    },
     "filters": [],
     "inventory": 5,
-    "par": 2,
+    "par": 3,
     "optimal": [
       {
         "x": 0,
-        "y": 1,
+        "y": 0,
         "orientation": "/"
       },
       {
-        "x": 0,
-        "y": 5,
+        "x": 3,
+        "y": 0,
+        "orientation": "\\"
+      },
+      {
+        "x": 3,
+        "y": 2,
         "orientation": "\\"
       }
     ]
@@ -427,57 +555,89 @@ export const ROTATION: Board[] = [
     "date": "2026-12-14",
     "gameNumber": 9,
     "dayInCycle": 8,
-    "difficulty": "calm",
+    "difficulty": "wild",
     "sources": [
       {
-        "x": 2,
+        "x": 5,
+        "y": 3,
+        "dir": "left",
+        "color": "magenta"
+      },
+      {
+        "x": 0,
         "y": 0,
-        "dir": "down",
+        "dir": "right",
         "color": "cyan"
       }
     ],
     "crystals": [
       {
-        "x": 2,
-        "y": 3,
-        "color": "cyan"
-      },
-      {
-        "x": 1,
+        "x": 4,
         "y": 4,
-        "color": "cyan"
+        "color": "magenta"
+      },
+      {
+        "x": 3,
+        "y": 5,
+        "color": "magenta"
       },
       {
         "x": 2,
-        "y": 5,
+        "y": 4,
         "color": "cyan"
       }
     ],
     "blockers": [
       {
-        "x": 4,
-        "y": 5
-      }
-    ],
-    "splitter": undefined,
-    "filters": [],
-    "inventory": 5,
-    "par": 3,
-    "optimal": [
+        "x": 2,
+        "y": 0
+      },
       {
         "x": 0,
-        "y": 4,
-        "orientation": "/"
+        "y": 3
+      },
+      {
+        "x": 5,
+        "y": 1
       },
       {
         "x": 2,
-        "y": 4,
+        "y": 3
+      }
+    ],
+    "splitter": {
+      "x": 3,
+      "y": 3
+    },
+    "filters": [
+      {
+        "x": 2,
+        "y": 5,
+        "color": "cyan"
+      }
+    ],
+    "inventory": 6,
+    "par": 4,
+    "optimal": [
+      {
+        "x": 1,
+        "y": 0,
+        "orientation": "\\"
+      },
+      {
+        "x": 4,
+        "y": 3,
         "orientation": "/"
       },
       {
-        "x": 0,
-        "y": 5,
+        "x": 1,
+        "y": 4,
         "orientation": "\\"
+      },
+      {
+        "x": 4,
+        "y": 5,
+        "orientation": "/"
       }
     ]
   },
@@ -533,63 +693,10 @@ export const ROTATION: Board[] = [
     "date": "2026-12-16",
     "gameNumber": 11,
     "dayInCycle": 10,
-    "difficulty": "calm",
+    "difficulty": "brisk",
     "sources": [
-      {
-        "x": 5,
-        "y": 5,
-        "dir": "left",
-        "color": "cyan"
-      }
-    ],
-    "crystals": [
       {
         "x": 3,
-        "y": 5,
-        "color": "cyan"
-      },
-      {
-        "x": 0,
-        "y": 3,
-        "color": "cyan"
-      },
-      {
-        "x": 1,
-        "y": 0,
-        "color": "cyan"
-      }
-    ],
-    "blockers": [
-      {
-        "x": 5,
-        "y": 2
-      }
-    ],
-    "splitter": undefined,
-    "filters": [],
-    "inventory": 5,
-    "par": 2,
-    "optimal": [
-      {
-        "x": 0,
-        "y": 0,
-        "orientation": "/"
-      },
-      {
-        "x": 0,
-        "y": 5,
-        "orientation": "\\"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-17",
-    "gameNumber": 12,
-    "dayInCycle": 11,
-    "difficulty": "calm",
-    "sources": [
-      {
-        "x": 0,
         "y": 0,
         "dir": "down",
         "color": "amber"
@@ -597,41 +704,148 @@ export const ROTATION: Board[] = [
     ],
     "crystals": [
       {
-        "x": 0,
+        "x": 4,
+        "y": 1,
+        "color": "amber"
+      },
+      {
+        "x": 5,
         "y": 2,
         "color": "amber"
       },
       {
-        "x": 2,
+        "x": 3,
         "y": 5,
-        "color": "amber"
-      },
-      {
-        "x": 2,
-        "y": 4,
         "color": "amber"
       }
     ],
     "blockers": [
       {
-        "x": 4,
-        "y": 3
+        "x": 2,
+        "y": 4
+      },
+      {
+        "x": 1,
+        "y": 4
       }
     ],
-    "splitter": undefined,
+    "splitter": {
+      "x": 4,
+      "y": 5
+    },
     "filters": [],
     "inventory": 5,
-    "par": 2,
+    "par": 3,
     "optimal": [
+      {
+        "x": 3,
+        "y": 1,
+        "orientation": "\\"
+      },
+      {
+        "x": 5,
+        "y": 1,
+        "orientation": "\\"
+      },
+      {
+        "x": 5,
+        "y": 5,
+        "orientation": "/"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "gameNumber": 12,
+    "dayInCycle": 11,
+    "difficulty": "wild",
+    "sources": [
+      {
+        "x": 1,
+        "y": 0,
+        "dir": "down",
+        "color": "magenta"
+      },
+      {
+        "x": 0,
+        "y": 5,
+        "dir": "right",
+        "color": "cyan"
+      }
+    ],
+    "crystals": [
       {
         "x": 0,
         "y": 3,
+        "color": "magenta"
+      },
+      {
+        "x": 1,
+        "y": 4,
+        "color": "magenta"
+      },
+      {
+        "x": 2,
+        "y": 1,
+        "color": "cyan"
+      }
+    ],
+    "blockers": [
+      {
+        "x": 0,
+        "y": 1
+      },
+      {
+        "x": 2,
+        "y": 5
+      },
+      {
+        "x": 4,
+        "y": 2
+      },
+      {
+        "x": 4,
+        "y": 0
+      }
+    ],
+    "splitter": {
+      "x": 2,
+      "y": 3
+    },
+    "filters": [
+      {
+        "x": 2,
+        "y": 2,
+        "color": "cyan"
+      },
+      {
+        "x": 3,
+        "y": 0,
+        "color": "magenta"
+      }
+    ],
+    "inventory": 6,
+    "par": 4,
+    "optimal": [
+      {
+        "x": 0,
+        "y": 2,
+        "orientation": "/"
+      },
+      {
+        "x": 1,
+        "y": 2,
+        "orientation": "/"
+      },
+      {
+        "x": 0,
+        "y": 4,
         "orientation": "\\"
       },
       {
         "x": 2,
-        "y": 3,
-        "orientation": "\\"
+        "y": 4,
+        "orientation": "/"
       }
     ]
   },
@@ -687,46 +901,66 @@ export const ROTATION: Board[] = [
     "date": "2026-12-19",
     "gameNumber": 14,
     "dayInCycle": 13,
-    "difficulty": "calm",
+    "difficulty": "brisk",
     "sources": [
       {
-        "x": 5,
-        "y": 1,
-        "dir": "left",
+        "x": 4,
+        "y": 5,
+        "dir": "up",
         "color": "cyan"
       }
     ],
     "crystals": [
       {
-        "x": 2,
-        "y": 1,
-        "color": "cyan"
-      },
-      {
-        "x": 1,
+        "x": 4,
         "y": 3,
         "color": "cyan"
       },
       {
-        "x": 0,
-        "y": 4,
+        "x": 5,
+        "y": 1,
         "color": "cyan"
+      },
+      {
+        "x": 2,
+        "y": 0,
+        "color": "magenta"
       }
     ],
-    "blockers": [],
+    "blockers": [
+      {
+        "x": 2,
+        "y": 2
+      },
+      {
+        "x": 4,
+        "y": 1
+      }
+    ],
     "splitter": undefined,
-    "filters": [],
+    "filters": [
+      {
+        "x": 4,
+        "y": 0,
+        "color": "magenta"
+      }
+    ],
     "inventory": 5,
-    "par": 2,
+    "par": 3,
     "optimal": [
       {
-        "x": 1,
-        "y": 1,
+        "x": 5,
+        "y": 0,
+        "orientation": "\\"
+      },
+      {
+        "x": 4,
+        "y": 2,
         "orientation": "/"
       },
       {
-        "x": 1,
-        "y": 4,
+        "x": 5,
+        "y": 2,
         "orientation": "/"
       }
     ]
@@ -735,13 +969,19 @@ export const ROTATION: Board[] = [
     "date": "2026-12-20",
     "gameNumber": 15,
     "dayInCycle": 14,
-    "difficulty": "calm",
+    "difficulty": "wild",
     "sources": [
       {
         "x": 5,
-        "y": 4,
+        "y": 3,
         "dir": "left",
         "color": "cyan"
+      },
+      {
+        "x": 1,
+        "y": 0,
+        "dir": "down",
+        "color": "magenta"
       }
     ],
     "crystals": [
@@ -751,35 +991,71 @@ export const ROTATION: Board[] = [
         "color": "cyan"
       },
       {
-        "x": 2,
-        "y": 0,
+        "x": 1,
+        "y": 2,
         "color": "cyan"
       },
       {
-        "x": 0,
-        "y": 4,
+        "x": 4,
+        "y": 1,
         "color": "cyan"
       }
     ],
-    "blockers": [],
-    "splitter": undefined,
-    "filters": [],
-    "inventory": 5,
-    "par": 3,
+    "blockers": [
+      {
+        "x": 3,
+        "y": 0
+      },
+      {
+        "x": 2,
+        "y": 1
+      },
+      {
+        "x": 5,
+        "y": 4
+      },
+      {
+        "x": 4,
+        "y": 2
+      }
+    ],
+    "splitter": {
+      "x": 2,
+      "y": 2
+    },
+    "filters": [
+      {
+        "x": 2,
+        "y": 3,
+        "color": "magenta"
+      },
+      {
+        "x": 1,
+        "y": 3,
+        "color": "cyan"
+      }
+    ],
+    "inventory": 6,
+    "par": 4,
     "optimal": [
       {
+        "x": 3,
+        "y": 1,
+        "orientation": "/"
+      },
+      {
         "x": 0,
-        "y": 0,
+        "y": 2,
         "orientation": "/"
       },
       {
         "x": 3,
-        "y": 0,
-        "orientation": "\\"
+        "y": 2,
+        "orientation": "/"
       },
       {
-        "x": 3,
-        "y": 4,
+        "x": 0,
+        "y": 3,
         "orientation": "\\"
       }
     ]
@@ -841,29 +1117,197 @@ export const ROTATION: Board[] = [
     "date": "2026-12-22",
     "gameNumber": 17,
     "dayInCycle": 16,
-    "difficulty": "calm",
+    "difficulty": "brisk",
     "sources": [
       {
-        "x": 0,
-        "y": 0,
-        "dir": "right",
+        "x": 5,
+        "y": 5,
+        "dir": "up",
         "color": "cyan"
       }
     ],
     "crystals": [
       {
-        "x": 2,
-        "y": 0,
+        "x": 5,
+        "y": 3,
         "color": "cyan"
       },
       {
+        "x": 2,
+        "y": 1,
+        "color": "amber"
+      },
+      {
+        "x": 0,
+        "y": 2,
+        "color": "amber"
+      }
+    ],
+    "blockers": [
+      {
+        "x": 1,
+        "y": 2
+      },
+      {
+        "x": 4,
+        "y": 5
+      }
+    ],
+    "splitter": undefined,
+    "filters": [
+      {
         "x": 5,
+        "y": 1,
+        "color": "amber"
+      }
+    ],
+    "inventory": 6,
+    "par": 4,
+    "optimal": [
+      {
+        "x": 0,
+        "y": 0,
+        "orientation": "/"
+      },
+      {
+        "x": 5,
+        "y": 0,
+        "orientation": "\\"
+      },
+      {
+        "x": 0,
+        "y": 3,
+        "orientation": "\\"
+      },
+      {
+        "x": 2,
+        "y": 3,
+        "orientation": "/"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "gameNumber": 18,
+    "dayInCycle": 17,
+    "difficulty": "wild",
+    "sources": [
+      {
+        "x": 4,
+        "y": 5,
+        "dir": "up",
+        "color": "magenta"
+      },
+      {
+        "x": 5,
+        "y": 0,
+        "dir": "down",
+        "color": "amber"
+      }
+    ],
+    "crystals": [
+      {
+        "x": 3,
+        "y": 4,
+        "color": "magenta"
+      },
+      {
+        "x": 1,
+        "y": 5,
+        "color": "magenta"
+      },
+      {
+        "x": 0,
+        "y": 2,
+        "color": "magenta"
+      }
+    ],
+    "blockers": [
+      {
+        "x": 4,
+        "y": 2
+      },
+      {
+        "x": 3,
+        "y": 2
+      },
+      {
+        "x": 3,
+        "y": 5
+      },
+      {
+        "x": 5,
+        "y": 4
+      }
+    ],
+    "splitter": {
+      "x": 0,
+      "y": 4
+    },
+    "filters": [
+      {
+        "x": 2,
+        "y": 0,
+        "color": "amber"
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "color": "amber"
+      }
+    ],
+    "inventory": 6,
+    "par": 4,
+    "optimal": [
+      {
+        "x": 2,
+        "y": 3,
+        "orientation": "/"
+      },
+      {
+        "x": 4,
+        "y": 3,
+        "orientation": "\\"
+      },
+      {
+        "x": 0,
+        "y": 5,
+        "orientation": "\\"
+      },
+      {
+        "x": 2,
+        "y": 5,
+        "orientation": "/"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "gameNumber": 19,
+    "dayInCycle": 18,
+    "difficulty": "calm",
+    "sources": [
+      {
+        "x": 3,
+        "y": 0,
+        "dir": "down",
+        "color": "cyan"
+      }
+    ],
+    "crystals": [
+      {
+        "x": 3,
         "y": 2,
         "color": "cyan"
       },
       {
         "x": 4,
         "y": 5,
+        "color": "cyan"
+      },
+      {
+        "x": 5,
+        "y": 4,
         "color": "cyan"
       }
     ],
@@ -874,146 +1318,13 @@ export const ROTATION: Board[] = [
     "par": 2,
     "optimal": [
       {
-        "x": 5,
-        "y": 0,
+        "x": 3,
+        "y": 5,
         "orientation": "\\"
       },
       {
         "x": 5,
         "y": 5,
-        "orientation": "/"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-23",
-    "gameNumber": 18,
-    "dayInCycle": 17,
-    "difficulty": "brisk",
-    "sources": [
-      {
-        "x": 5,
-        "y": 5,
-        "dir": "left",
-        "color": "cyan"
-      }
-    ],
-    "crystals": [
-      {
-        "x": 3,
-        "y": 4,
-        "color": "cyan"
-      },
-      {
-        "x": 4,
-        "y": 0,
-        "color": "amber"
-      },
-      {
-        "x": 5,
-        "y": 1,
-        "color": "amber"
-      }
-    ],
-    "blockers": [
-      {
-        "x": 2,
-        "y": 5
-      },
-      {
-        "x": 5,
-        "y": 4
-      }
-    ],
-    "splitter": undefined,
-    "filters": [
-      {
-        "x": 3,
-        "y": 2,
-        "color": "amber"
-      }
-    ],
-    "inventory": 5,
-    "par": 3,
-    "optimal": [
-      {
-        "x": 3,
-        "y": 0,
-        "orientation": "/"
-      },
-      {
-        "x": 5,
-        "y": 0,
-        "orientation": "\\"
-      },
-      {
-        "x": 3,
-        "y": 5,
-        "orientation": "\\"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-24",
-    "gameNumber": 19,
-    "dayInCycle": 18,
-    "difficulty": "brisk",
-    "sources": [
-      {
-        "x": 3,
-        "y": 5,
-        "dir": "up",
-        "color": "amber"
-      }
-    ],
-    "crystals": [
-      {
-        "x": 3,
-        "y": 1,
-        "color": "amber"
-      },
-      {
-        "x": 4,
-        "y": 0,
-        "color": "amber"
-      },
-      {
-        "x": 4,
-        "y": 3,
-        "color": "amber"
-      }
-    ],
-    "blockers": [
-      {
-        "x": 2,
-        "y": 4
-      },
-      {
-        "x": 1,
-        "y": 4
-      }
-    ],
-    "splitter": {
-      "x": 4,
-      "y": 2
-    },
-    "filters": [],
-    "inventory": 5,
-    "par": 3,
-    "optimal": [
-      {
-        "x": 3,
-        "y": 0,
-        "orientation": "/"
-      },
-      {
-        "x": 5,
-        "y": 0,
-        "orientation": "\\"
-      },
-      {
-        "x": 5,
-        "y": 3,
         "orientation": "/"
       }
     ]
@@ -1087,63 +1398,88 @@ export const ROTATION: Board[] = [
     "date": "2026-12-26",
     "gameNumber": 21,
     "dayInCycle": 20,
-    "difficulty": "brisk",
+    "difficulty": "wild",
     "sources": [
       {
-        "x": 0,
+        "x": 2,
         "y": 0,
-        "dir": "right",
+        "dir": "down",
+        "color": "cyan"
+      },
+      {
+        "x": 3,
+        "y": 5,
+        "dir": "up",
         "color": "magenta"
       }
     ],
     "crystals": [
       {
         "x": 1,
-        "y": 4,
-        "color": "magenta"
+        "y": 1,
+        "color": "cyan"
       },
       {
-        "x": 2,
+        "x": 0,
+        "y": 3,
+        "color": "cyan"
+      },
+      {
+        "x": 1,
         "y": 5,
-        "color": "magenta"
-      },
-      {
-        "x": 3,
-        "y": 4,
-        "color": "magenta"
+        "color": "cyan"
       }
     ],
     "blockers": [
       {
         "x": 3,
+        "y": 0
+      },
+      {
+        "x": 3,
         "y": 1
       },
       {
-        "x": 2,
-        "y": 2
+        "x": 5,
+        "y": 5
+      },
+      {
+        "x": 3,
+        "y": 3
       }
     ],
     "splitter": {
-      "x": 1,
-      "y": 3
+      "x": 0,
+      "y": 1
     },
-    "filters": [],
-    "inventory": 5,
-    "par": 3,
+    "filters": [
+      {
+        "x": 2,
+        "y": 5,
+        "color": "magenta"
+      }
+    ],
+    "inventory": 6,
+    "par": 4,
     "optimal": [
+      {
+        "x": 0,
+        "y": 0,
+        "orientation": "/"
+      },
       {
         "x": 1,
         "y": 0,
         "orientation": "\\"
       },
       {
-        "x": 1,
-        "y": 5,
+        "x": 0,
+        "y": 4,
         "orientation": "\\"
       },
       {
-        "x": 3,
-        "y": 5,
+        "x": 2,
+        "y": 4,
         "orientation": "/"
       }
     ]
@@ -1152,7 +1488,7 @@ export const ROTATION: Board[] = [
     "date": "2026-12-27",
     "gameNumber": 22,
     "dayInCycle": 21,
-    "difficulty": "brisk",
+    "difficulty": "calm",
     "sources": [
       {
         "x": 3,
@@ -1163,56 +1499,41 @@ export const ROTATION: Board[] = [
     ],
     "crystals": [
       {
-        "x": 1,
+        "x": 3,
         "y": 2,
         "color": "amber"
       },
       {
-        "x": 0,
-        "y": 4,
+        "x": 4,
+        "y": 5,
         "color": "amber"
       },
       {
-        "x": 3,
-        "y": 5,
+        "x": 5,
+        "y": 1,
         "color": "amber"
       }
     ],
     "blockers": [
-      {
-        "x": 1,
-        "y": 1
-      },
       {
         "x": 2,
         "y": 1
       }
     ],
     "splitter": undefined,
-    "filters": [
-      {
-        "x": 4,
-        "y": 5,
-        "color": "cyan"
-      }
-    ],
+    "filters": [],
     "inventory": 5,
-    "par": 3,
+    "par": 2,
     "optimal": [
       {
-        "x": 0,
-        "y": 2,
-        "orientation": "/"
-      },
-      {
         "x": 3,
-        "y": 2,
-        "orientation": "/"
-      },
-      {
-        "x": 0,
         "y": 5,
         "orientation": "\\"
+      },
+      {
+        "x": 5,
+        "y": 5,
+        "orientation": "/"
       }
     ]
   },
@@ -1288,67 +1609,89 @@ export const ROTATION: Board[] = [
     "date": "2026-12-29",
     "gameNumber": 24,
     "dayInCycle": 23,
-    "difficulty": "brisk",
+    "difficulty": "wild",
     "sources": [
       {
-        "x": 0,
-        "y": 2,
-        "dir": "right",
+        "x": 4,
+        "y": 5,
+        "dir": "up",
         "color": "cyan"
+      },
+      {
+        "x": 1,
+        "y": 5,
+        "dir": "up",
+        "color": "amber"
       }
     ],
     "crystals": [
       {
-        "x": 2,
+        "x": 3,
         "y": 3,
         "color": "cyan"
       },
       {
-        "x": 4,
-        "y": 5,
+        "x": 2,
+        "y": 2,
         "color": "cyan"
       },
       {
-        "x": 5,
-        "y": 2,
-        "color": "amber"
+        "x": 1,
+        "y": 1,
+        "color": "cyan"
       }
     ],
     "blockers": [
       {
-        "x": 5,
-        "y": 0
+        "x": 0,
+        "y": 5
       },
       {
-        "x": 2,
+        "x": 5,
+        "y": 1
+      },
+      {
+        "x": 0,
+        "y": 3
+      },
+      {
+        "x": 4,
         "y": 0
       }
     ],
-    "splitter": undefined,
+    "splitter": {
+      "x": 2,
+      "y": 1
+    },
     "filters": [
       {
-        "x": 5,
-        "y": 3,
-        "color": "amber"
+        "x": 1,
+        "y": 2,
+        "color": "magenta"
       }
     ],
-    "inventory": 5,
-    "par": 3,
+    "inventory": 6,
+    "par": 4,
     "optimal": [
       {
-        "x": 2,
-        "y": 2,
-        "orientation": "\\"
-      },
-      {
-        "x": 2,
-        "y": 5,
-        "orientation": "\\"
-      },
-      {
-        "x": 5,
-        "y": 5,
+        "x": 1,
+        "y": 0,
         "orientation": "/"
+      },
+      {
+        "x": 2,
+        "y": 0,
+        "orientation": "\\"
+      },
+      {
+        "x": 2,
+        "y": 3,
+        "orientation": "\\"
+      },
+      {
+        "x": 4,
+        "y": 3,
+        "orientation": "\\"
       }
     ]
   },
@@ -1356,62 +1699,45 @@ export const ROTATION: Board[] = [
     "date": "2026-12-30",
     "gameNumber": 25,
     "dayInCycle": 24,
-    "difficulty": "brisk",
+    "difficulty": "calm",
     "sources": [
       {
         "x": 0,
         "y": 0,
         "dir": "down",
-        "color": "magenta"
+        "color": "amber"
       }
     ],
     "crystals": [
       {
         "x": 0,
-        "y": 3,
-        "color": "magenta"
-      },
-      {
-        "x": 1,
         "y": 4,
-        "color": "magenta"
+        "color": "amber"
       },
       {
         "x": 1,
         "y": 5,
-        "color": "magenta"
-      }
-    ],
-    "blockers": [
-      {
-        "x": 5,
-        "y": 3
+        "color": "amber"
       },
       {
-        "x": 2,
-        "y": 2
+        "x": 5,
+        "y": 3,
+        "color": "amber"
       }
     ],
-    "splitter": {
-      "x": 0,
-      "y": 2
-    },
+    "blockers": [],
+    "splitter": undefined,
     "filters": [],
     "inventory": 5,
-    "par": 3,
+    "par": 2,
     "optimal": [
       {
         "x": 0,
-        "y": 4,
+        "y": 5,
         "orientation": "\\"
       },
       {
-        "x": 2,
-        "y": 4,
-        "orientation": "\\"
-      },
-      {
-        "x": 2,
+        "x": 5,
         "y": 5,
         "orientation": "/"
       }
@@ -1494,52 +1820,72 @@ export const ROTATION: Board[] = [
     "date": "2027-01-01",
     "gameNumber": 27,
     "dayInCycle": 26,
-    "difficulty": "brisk",
+    "difficulty": "wild",
     "sources": [
       {
-        "x": 3,
+        "x": 4,
         "y": 0,
         "dir": "down",
-        "color": "amber"
+        "color": "magenta"
+      },
+      {
+        "x": 2,
+        "y": 5,
+        "dir": "up",
+        "color": "cyan"
       }
     ],
     "crystals": [
       {
-        "x": 4,
-        "y": 1,
-        "color": "amber"
+        "x": 5,
+        "y": 2,
+        "color": "magenta"
       },
       {
-        "x": 5,
+        "x": 3,
         "y": 3,
         "color": "amber"
       },
       {
-        "x": 3,
-        "y": 5,
+        "x": 0,
+        "y": 2,
         "color": "amber"
       }
     ],
     "blockers": [
       {
-        "x": 2,
-        "y": 4
+        "x": 5,
+        "y": 5
       },
       {
-        "x": 1,
+        "x": 4,
+        "y": 5
+      },
+      {
+        "x": 4,
         "y": 2
+      },
+      {
+        "x": 0,
+        "y": 4
       }
     ],
     "splitter": {
       "x": 2,
-      "y": 5
+      "y": 3
     },
-    "filters": [],
-    "inventory": 5,
-    "par": 3,
+    "filters": [
+      {
+        "x": 4,
+        "y": 3,
+        "color": "amber"
+      }
+    ],
+    "inventory": 6,
+    "par": 4,
     "optimal": [
       {
-        "x": 3,
+        "x": 4,
         "y": 1,
         "orientation": "\\"
       },
@@ -1549,8 +1895,13 @@ export const ROTATION: Board[] = [
         "orientation": "\\"
       },
       {
+        "x": 2,
+        "y": 2,
+        "orientation": "\\"
+      },
+      {
         "x": 5,
-        "y": 5,
+        "y": 3,
         "orientation": "/"
       }
     ]
@@ -1559,7 +1910,7 @@ export const ROTATION: Board[] = [
     "date": "2027-01-02",
     "gameNumber": 28,
     "dayInCycle": 27,
-    "difficulty": "brisk",
+    "difficulty": "calm",
     "sources": [
       {
         "x": 3,
@@ -1570,52 +1921,40 @@ export const ROTATION: Board[] = [
     ],
     "crystals": [
       {
+        "x": 3,
+        "y": 4,
+        "color": "amber"
+      },
+      {
         "x": 4,
-        "y": 1,
+        "y": 5,
         "color": "amber"
       },
       {
         "x": 5,
-        "y": 2,
-        "color": "amber"
-      },
-      {
-        "x": 2,
-        "y": 5,
+        "y": 4,
         "color": "amber"
       }
     ],
     "blockers": [
       {
-        "x": 1,
-        "y": 2
-      },
-      {
-        "x": 3,
-        "y": 4
+        "x": 0,
+        "y": 5
       }
     ],
-    "splitter": {
-      "x": 5,
-      "y": 3
-    },
+    "splitter": undefined,
     "filters": [],
     "inventory": 5,
-    "par": 3,
+    "par": 2,
     "optimal": [
       {
         "x": 3,
-        "y": 1,
+        "y": 5,
         "orientation": "\\"
       },
       {
         "x": 5,
-        "y": 1,
-        "orientation": "\\"
-      },
-      {
-        "x": 2,
-        "y": 3,
+        "y": 5,
         "orientation": "/"
       }
     ]
@@ -1689,62 +2028,92 @@ export const ROTATION: Board[] = [
     "date": "2027-01-04",
     "gameNumber": 30,
     "dayInCycle": 29,
-    "difficulty": "brisk",
+    "difficulty": "wild",
     "sources": [
       {
         "x": 1,
         "y": 5,
         "dir": "up",
         "color": "cyan"
+      },
+      {
+        "x": 0,
+        "y": 2,
+        "dir": "right",
+        "color": "magenta"
       }
     ],
     "crystals": [
       {
         "x": 2,
-        "y": 4,
-        "color": "cyan"
+        "y": 2,
+        "color": "amber"
       },
       {
-        "x": 5,
-        "y": 1,
+        "x": 3,
+        "y": 0,
         "color": "cyan"
       },
       {
         "x": 4,
-        "y": 0,
+        "y": 2,
         "color": "cyan"
       }
     ],
     "blockers": [
       {
-        "x": 3,
-        "y": 5
+        "x": 0,
+        "y": 4
       },
       {
-        "x": 4,
+        "x": 5,
+        "y": 2
+      },
+      {
+        "x": 5,
+        "y": 0
+      },
+      {
+        "x": 1,
         "y": 3
       }
     ],
     "splitter": {
       "x": 4,
-      "y": 4
+      "y": 1
     },
-    "filters": [],
-    "inventory": 5,
-    "par": 3,
+    "filters": [
+      {
+        "x": 2,
+        "y": 3,
+        "color": "amber"
+      },
+      {
+        "x": 2,
+        "y": 1,
+        "color": "cyan"
+      }
+    ],
+    "inventory": 6,
+    "par": 4,
     "optimal": [
       {
-        "x": 1,
+        "x": 2,
         "y": 0,
         "orientation": "/"
       },
       {
-        "x": 5,
+        "x": 4,
         "y": 0,
         "orientation": "\\"
       },
       {
-        "x": 5,
+        "x": 1,
+        "y": 4,
+        "orientation": "/"
+      },
+      {
+        "x": 2,
         "y": 4,
         "orientation": "/"
       }
@@ -1754,67 +2123,47 @@ export const ROTATION: Board[] = [
     "date": "2027-01-05",
     "gameNumber": 31,
     "dayInCycle": 30,
-    "difficulty": "brisk",
+    "difficulty": "calm",
     "sources": [
       {
-        "x": 3,
-        "y": 5,
-        "dir": "up",
-        "color": "amber"
+        "x": 0,
+        "y": 0,
+        "dir": "down",
+        "color": "magenta"
       }
     ],
     "crystals": [
       {
-        "x": 2,
-        "y": 4,
-        "color": "amber"
-      },
-      {
         "x": 0,
-        "y": 2,
+        "y": 4,
         "color": "magenta"
       },
       {
-        "x": 1,
-        "y": 0,
+        "x": 2,
+        "y": 5,
         "color": "magenta"
-      }
-    ],
-    "blockers": [
-      {
-        "x": 1,
-        "y": 1
       },
       {
-        "x": 4,
-        "y": 4
-      }
-    ],
-    "splitter": undefined,
-    "filters": [
-      {
-        "x": 1,
+        "x": 5,
         "y": 4,
         "color": "magenta"
       }
     ],
+    "blockers": [],
+    "splitter": undefined,
+    "filters": [],
     "inventory": 5,
-    "par": 3,
+    "par": 2,
     "optimal": [
       {
         "x": 0,
-        "y": 0,
+        "y": 5,
+        "orientation": "\\"
+      },
+      {
+        "x": 5,
+        "y": 5,
         "orientation": "/"
-      },
-      {
-        "x": 0,
-        "y": 4,
-        "orientation": "\\"
-      },
-      {
-        "x": 3,
-        "y": 4,
-        "orientation": "\\"
       }
     ]
   },
@@ -1887,46 +2236,134 @@ export const ROTATION: Board[] = [
     "date": "2027-01-07",
     "gameNumber": 33,
     "dayInCycle": 32,
-    "difficulty": "brisk",
+    "difficulty": "wild",
     "sources": [
       {
-        "x": 4,
-        "y": 5,
-        "dir": "up",
+        "x": 0,
+        "y": 0,
+        "dir": "right",
+        "color": "amber"
+      },
+      {
+        "x": 5,
+        "y": 0,
+        "dir": "down",
         "color": "cyan"
       }
     ],
     "crystals": [
       {
-        "x": 3,
-        "y": 4,
-        "color": "cyan"
-      },
-      {
-        "x": 0,
-        "y": 2,
-        "color": "cyan"
+        "x": 2,
+        "y": 1,
+        "color": "amber"
       },
       {
         "x": 1,
-        "y": 0,
+        "y": 5,
+        "color": "magenta"
+      },
+      {
+        "x": 0,
+        "y": 3,
         "color": "cyan"
       }
     ],
     "blockers": [
       {
-        "x": 2,
-        "y": 2
+        "x": 4,
+        "y": 3
       },
       {
-        "x": 4,
+        "x": 3,
         "y": 1
+      },
+      {
+        "x": 5,
+        "y": 3
+      },
+      {
+        "x": 5,
+        "y": 5
       }
     ],
     "splitter": {
       "x": 2,
-      "y": 0
+      "y": 2
     },
+    "filters": [
+      {
+        "x": 2,
+        "y": 5,
+        "color": "magenta"
+      },
+      {
+        "x": 0,
+        "y": 4,
+        "color": "cyan"
+      }
+    ],
+    "inventory": 7,
+    "par": 5,
+    "optimal": [
+      {
+        "x": 2,
+        "y": 0,
+        "orientation": "\\"
+      },
+      {
+        "x": 2,
+        "y": 4,
+        "orientation": "\\"
+      },
+      {
+        "x": 3,
+        "y": 4,
+        "orientation": "\\"
+      },
+      {
+        "x": 3,
+        "y": 5,
+        "orientation": "/"
+      },
+      {
+        "x": 0,
+        "y": 5,
+        "orientation": "\\"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-08",
+    "gameNumber": 34,
+    "dayInCycle": 33,
+    "difficulty": "calm",
+    "sources": [
+      {
+        "x": 3,
+        "y": 5,
+        "dir": "up",
+        "color": "magenta"
+      }
+    ],
+    "crystals": [
+      {
+        "x": 3,
+        "y": 1,
+        "color": "magenta"
+      },
+      {
+        "x": 1,
+        "y": 0,
+        "color": "magenta"
+      },
+      {
+        "x": 1,
+        "y": 1,
+        "color": "magenta"
+      }
+    ],
+    "blockers": [],
+    "splitter": undefined,
     "filters": [],
     "inventory": 5,
     "par": 3,
@@ -1937,83 +2374,13 @@ export const ROTATION: Board[] = [
         "orientation": "/"
       },
       {
-        "x": 0,
-        "y": 4,
-        "orientation": "\\"
-      },
-      {
-        "x": 4,
-        "y": 4,
-        "orientation": "\\"
-      }
-    ]
-  },
-  {
-    "date": "2027-01-08",
-    "gameNumber": 34,
-    "dayInCycle": 33,
-    "difficulty": "brisk",
-    "sources": [
-      {
-        "x": 5,
-        "y": 5,
-        "dir": "left",
-        "color": "amber"
-      }
-    ],
-    "crystals": [
-      {
-        "x": 4,
-        "y": 4,
-        "color": "amber"
-      },
-      {
-        "x": 5,
-        "y": 2,
-        "color": "amber"
-      },
-      {
-        "x": 4,
-        "y": 0,
-        "color": "amber"
-      }
-    ],
-    "blockers": [
-      {
-        "x": 0,
-        "y": 0
-      },
-      {
         "x": 3,
-        "y": 2
-      }
-    ],
-    "splitter": {
-      "x": 5,
-      "y": 3
-    },
-    "filters": [],
-    "inventory": 6,
-    "par": 4,
-    "optimal": [
-      {
-        "x": 1,
-        "y": 0,
-        "orientation": "/"
-      },
-      {
-        "x": 5,
         "y": 0,
         "orientation": "\\"
       },
       {
-        "x": 4,
-        "y": 3,
-        "orientation": "/"
-      },
-      {
-        "x": 1,
-        "y": 5,
+        "x": 0,
+        "y": 1,
         "orientation": "\\"
       }
     ]
@@ -2022,93 +2389,63 @@ export const ROTATION: Board[] = [
     "date": "2027-01-09",
     "gameNumber": 35,
     "dayInCycle": 34,
-    "difficulty": "wild",
+    "difficulty": "brisk",
     "sources": [
       {
         "x": 0,
-        "y": 3,
+        "y": 0,
         "dir": "right",
         "color": "cyan"
-      },
-      {
-        "x": 2,
-        "y": 5,
-        "dir": "up",
-        "color": "amber"
       }
     ],
     "crystals": [
       {
-        "x": 0,
-        "y": 1,
+        "x": 1,
+        "y": 2,
+        "color": "cyan"
+      },
+      {
+        "x": 4,
+        "y": 4,
         "color": "cyan"
       },
       {
         "x": 3,
-        "y": 0,
+        "y": 5,
         "color": "cyan"
-      },
-      {
-        "x": 5,
-        "y": 2,
-        "color": "amber"
       }
     ],
     "blockers": [
       {
-        "x": 3,
-        "y": 5
-      },
-      {
-        "x": 1,
-        "y": 4
+        "x": 0,
+        "y": 3
       },
       {
         "x": 4,
-        "y": 1
-      },
-      {
-        "x": 2,
-        "y": 4
+        "y": 2
       }
     ],
     "splitter": {
-      "x": 5,
-      "y": 3
+      "x": 4,
+      "y": 5
     },
-    "filters": [
-      {
-        "x": 4,
-        "y": 0,
-        "color": "amber"
-      }
-    ],
-    "inventory": 7,
-    "par": 5,
+    "filters": [],
+    "inventory": 5,
+    "par": 3,
     "optimal": [
       {
         "x": 1,
-        "y": 3,
-        "orientation": "/"
+        "y": 0,
+        "orientation": "\\"
       },
       {
         "x": 1,
-        "y": 2,
+        "y": 3,
         "orientation": "\\"
       },
       {
-        "x": 0,
-        "y": 2,
-        "orientation": "\\"
-      },
-      {
-        "x": 0,
-        "y": 0,
-        "orientation": "/"
-      },
-      {
-        "x": 5,
-        "y": 0,
+        "x": 4,
+        "y": 3,
         "orientation": "\\"
       }
     ]
@@ -2212,94 +2549,52 @@ export const ROTATION: Board[] = [
     "date": "2027-01-11",
     "gameNumber": 37,
     "dayInCycle": 36,
-    "difficulty": "wild",
+    "difficulty": "calm",
     "sources": [
       {
-        "x": 0,
-        "y": 0,
-        "dir": "down",
-        "color": "magenta"
-      },
-      {
-        "x": 4,
-        "y": 5,
-        "dir": "up",
+        "x": 5,
+        "y": 2,
+        "dir": "left",
         "color": "amber"
       }
     ],
     "crystals": [
       {
+        "x": 3,
+        "y": 2,
+        "color": "amber"
+      },
+      {
         "x": 0,
-        "y": 3,
-        "color": "magenta"
+        "y": 4,
+        "color": "amber"
       },
       {
-        "x": 1,
-        "y": 1,
-        "color": "cyan"
-      },
-      {
-        "x": 2,
-        "y": 1,
-        "color": "cyan"
+        "x": 4,
+        "y": 5,
+        "color": "amber"
       }
     ],
     "blockers": [
       {
         "x": 5,
-        "y": 4
-      },
-      {
-        "x": 3,
         "y": 1
-      },
-      {
-        "x": 5,
-        "y": 2
-      },
-      {
-        "x": 3,
-        "y": 0
       }
     ],
-    "splitter": {
-      "x": 0,
-      "y": 2
-    },
-    "filters": [
-      {
-        "x": 1,
-        "y": 3,
-        "color": "amber"
-      },
-      {
-        "x": 1,
-        "y": 2,
-        "color": "cyan"
-      }
-    ],
-    "inventory": 6,
-    "par": 4,
+    "splitter": undefined,
+    "filters": [],
+    "inventory": 5,
+    "par": 2,
     "optimal": [
       {
-        "x": 1,
-        "y": 0,
+        "x": 0,
+        "y": 2,
         "orientation": "/"
-      },
-      {
-        "x": 2,
-        "y": 0,
-        "orientation": "\\"
       },
       {
         "x": 0,
-        "y": 4,
+        "y": 5,
         "orientation": "\\"
-      },
-      {
-        "x": 1,
-        "y": 4,
-        "orientation": "/"
       }
     ]
   },
@@ -2307,94 +2602,67 @@ export const ROTATION: Board[] = [
     "date": "2027-01-12",
     "gameNumber": 38,
     "dayInCycle": 37,
-    "difficulty": "wild",
+    "difficulty": "brisk",
     "sources": [
       {
-        "x": 0,
-        "y": 5,
-        "dir": "right",
-        "color": "amber"
-      },
-      {
-        "x": 4,
-        "y": 5,
-        "dir": "up",
+        "x": 2,
+        "y": 0,
+        "dir": "down",
         "color": "cyan"
       }
     ],
     "crystals": [
       {
         "x": 2,
-        "y": 2,
-        "color": "magenta"
+        "y": 4,
+        "color": "amber"
       },
       {
-        "x": 1,
-        "y": 1,
-        "color": "magenta"
+        "x": 3,
+        "y": 3,
+        "color": "amber"
       },
       {
-        "x": 1,
+        "x": 4,
         "y": 0,
-        "color": "magenta"
+        "color": "amber"
       }
     ],
     "blockers": [
       {
-        "x": 5,
-        "y": 0
+        "x": 0,
+        "y": 2
       },
       {
         "x": 1,
         "y": 2
-      },
-      {
-        "x": 5,
-        "y": 1
-      },
-      {
-        "x": 4,
-        "y": 3
       }
     ],
-    "splitter": {
-      "x": 2,
-      "y": 4
-    },
+    "splitter": undefined,
     "filters": [
       {
         "x": 2,
-        "y": 0,
-        "color": "magenta"
-      },
-      {
-        "x": 2,
         "y": 3,
-        "color": "magenta"
+        "color": "amber"
       }
     ],
-    "inventory": 6,
-    "par": 4,
+    "inventory": 5,
+    "par": 3,
     "optimal": [
       {
-        "x": 0,
+        "x": 3,
         "y": 0,
         "orientation": "/"
       },
       {
-        "x": 0,
-        "y": 1,
-        "orientation": "\\"
-      },
-      {
         "x": 2,
-        "y": 1,
+        "y": 5,
         "orientation": "\\"
       },
       {
-        "x": 4,
-        "y": 4,
-        "orientation": "\\"
+        "x": 3,
+        "y": 5,
+        "orientation": "/"
       }
     ]
   },
@@ -2497,89 +2765,47 @@ export const ROTATION: Board[] = [
     "date": "2027-01-14",
     "gameNumber": 40,
     "dayInCycle": 39,
-    "difficulty": "wild",
+    "difficulty": "calm",
     "sources": [
-      {
-        "x": 1,
-        "y": 0,
-        "dir": "down",
-        "color": "magenta"
-      },
       {
         "x": 3,
         "y": 5,
         "dir": "up",
-        "color": "cyan"
+        "color": "amber"
       }
     ],
     "crystals": [
       {
-        "x": 2,
+        "x": 3,
         "y": 1,
-        "color": "magenta"
-      },
-      {
-        "x": 2,
-        "y": 2,
-        "color": "magenta"
-      },
-      {
-        "x": 0,
-        "y": 4,
         "color": "amber"
-      }
-    ],
-    "blockers": [
-      {
-        "x": 2,
-        "y": 5
       },
       {
         "x": 4,
-        "y": 4
+        "y": 0,
+        "color": "amber"
       },
       {
         "x": 5,
-        "y": 0
-      },
-      {
-        "x": 2,
-        "y": 3
-      }
-    ],
-    "splitter": {
-      "x": 0,
-      "y": 3
-    },
-    "filters": [
-      {
-        "x": 1,
-        "y": 2,
+        "y": 1,
         "color": "amber"
       }
     ],
-    "inventory": 6,
-    "par": 4,
+    "blockers": [],
+    "splitter": undefined,
+    "filters": [],
+    "inventory": 5,
+    "par": 2,
     "optimal": [
       {
-        "x": 1,
-        "y": 1,
-        "orientation": "\\"
-      },
-      {
         "x": 3,
-        "y": 1,
-        "orientation": "\\"
-      },
-      {
-        "x": 0,
-        "y": 2,
+        "y": 0,
         "orientation": "/"
       },
       {
-        "x": 3,
-        "y": 2,
-        "orientation": "/"
+        "x": 5,
+        "y": 0,
+        "orientation": "\\"
       }
     ]
   },
@@ -2587,89 +2813,67 @@ export const ROTATION: Board[] = [
     "date": "2027-01-15",
     "gameNumber": 41,
     "dayInCycle": 40,
-    "difficulty": "wild",
+    "difficulty": "brisk",
     "sources": [
       {
-        "x": 5,
-        "y": 4,
-        "dir": "left",
-        "color": "cyan"
-      },
-      {
-        "x": 3,
+        "x": 0,
         "y": 0,
-        "dir": "down",
-        "color": "magenta"
+        "dir": "right",
+        "color": "amber"
       }
     ],
     "crystals": [
       {
-        "x": 3,
-        "y": 5,
-        "color": "cyan"
-      },
-      {
-        "x": 0,
+        "x": 2,
         "y": 1,
         "color": "amber"
       },
       {
-        "x": 1,
-        "y": 0,
+        "x": 4,
+        "y": 2,
         "color": "amber"
+      },
+      {
+        "x": 5,
+        "y": 4,
+        "color": "cyan"
       }
     ],
     "blockers": [
       {
-        "x": 4,
+        "x": 0,
         "y": 1
-      },
-      {
-        "x": 5,
-        "y": 3
-      },
-      {
-        "x": 5,
-        "y": 5
       },
       {
         "x": 3,
-        "y": 1
+        "y": 4
       }
     ],
-    "splitter": {
-      "x": 0,
-      "y": 4
-    },
+    "splitter": undefined,
     "filters": [
       {
-        "x": 0,
-        "y": 2,
-        "color": "amber"
+        "x": 5,
+        "y": 3,
+        "color": "cyan"
       }
     ],
-    "inventory": 6,
-    "par": 4,
+    "inventory": 5,
+    "par": 3,
     "optimal": [
       {
-        "x": 0,
+        "x": 2,
         "y": 0,
-        "orientation": "/"
-      },
-      {
-        "x": 4,
-        "y": 4,
-        "orientation": "/"
-      },
-      {
-        "x": 0,
-        "y": 5,
         "orientation": "\\"
       },
       {
-        "x": 4,
-        "y": 5,
-        "orientation": "/"
+        "x": 2,
+        "y": 2,
+        "orientation": "\\"
+      },
+      {
+        "x": 5,
+        "y": 2,
+        "orientation": "\\"
       }
     ]
   },
@@ -2772,17 +2976,11 @@ export const ROTATION: Board[] = [
     "date": "2027-01-17",
     "gameNumber": 43,
     "dayInCycle": 42,
-    "difficulty": "wild",
+    "difficulty": "calm",
     "sources": [
       {
-        "x": 2,
-        "y": 5,
-        "dir": "up",
-        "color": "magenta"
-      },
-      {
         "x": 0,
-        "y": 0,
+        "y": 3,
         "dir": "right",
         "color": "cyan"
       }
@@ -2791,69 +2989,33 @@ export const ROTATION: Board[] = [
       {
         "x": 2,
         "y": 3,
-        "color": "magenta"
-      },
-      {
-        "x": 1,
-        "y": 3,
-        "color": "magenta"
-      },
-      {
-        "x": 0,
-        "y": 3,
-        "color": "amber"
-      }
-    ],
-    "blockers": [
-      {
-        "x": 4,
-        "y": 1
+        "color": "cyan"
       },
       {
         "x": 3,
-        "y": 1
+        "y": 1,
+        "color": "cyan"
       },
       {
-        "x": 5,
-        "y": 0
-      },
-      {
-        "x": 5,
-        "y": 3
+        "x": 1,
+        "y": 0,
+        "color": "cyan"
       }
     ],
-    "splitter": {
-      "x": 1,
-      "y": 4
-    },
-    "filters": [
-      {
-        "x": 0,
-        "y": 4,
-        "color": "amber"
-      }
-    ],
-    "inventory": 6,
-    "par": 4,
+    "blockers": [],
+    "splitter": undefined,
+    "filters": [],
+    "inventory": 5,
+    "par": 2,
     "optimal": [
       {
-        "x": 1,
-        "y": 0,
-        "orientation": "/"
-      },
-      {
-        "x": 2,
+        "x": 3,
         "y": 0,
         "orientation": "\\"
       },
       {
-        "x": 0,
-        "y": 5,
-        "orientation": "\\"
-      },
-      {
-        "x": 1,
-        "y": 5,
+        "x": 3,
+        "y": 3,
         "orientation": "/"
       }
     ]
@@ -2862,99 +3024,67 @@ export const ROTATION: Board[] = [
     "date": "2027-01-18",
     "gameNumber": 44,
     "dayInCycle": 43,
-    "difficulty": "wild",
+    "difficulty": "brisk",
     "sources": [
       {
-        "x": 0,
-        "y": 2,
-        "dir": "right",
-        "color": "amber"
-      },
-      {
-        "x": 0,
-        "y": 3,
-        "dir": "right",
+        "x": 1,
+        "y": 0,
+        "dir": "down",
         "color": "cyan"
       }
     ],
     "crystals": [
       {
         "x": 1,
-        "y": 3,
-        "color": "amber"
+        "y": 2,
+        "color": "cyan"
       },
       {
-        "x": 1,
-        "y": 5,
-        "color": "amber"
-      },
-      {
-        "x": 5,
+        "x": 2,
         "y": 4,
-        "color": "amber"
+        "color": "cyan"
+      },
+      {
+        "x": 3,
+        "y": 5,
+        "color": "cyan"
       }
     ],
     "blockers": [
       {
-        "x": 5,
+        "x": 3,
         "y": 3
       },
       {
-        "x": 3,
-        "y": 0
-      },
-      {
-        "x": 4,
-        "y": 1
-      },
-      {
-        "x": 0,
-        "y": 0
+        "x": 1,
+        "y": 4
       }
     ],
-    "splitter": {
-      "x": 3,
-      "y": 5
-    },
+    "splitter": undefined,
     "filters": [
       {
         "x": 4,
         "y": 5,
         "color": "amber"
+      }
+    ],
+    "inventory": 5,
+    "par": 3,
+    "optimal": [
+      {
+        "x": 1,
+        "y": 3,
+        "orientation": "\\"
+      },
+      {
+        "x": 2,
+        "y": 3,
+        "orientation": "\\"
       },
       {
         "x": 2,
         "y": 5,
-        "color": "cyan"
-      }
-    ],
-    "inventory": 7,
-    "par": 5,
-    "optimal": [
-      {
-        "x": 1,
-        "y": 2,
         "orientation": "\\"
-      },
-      {
-        "x": 1,
-        "y": 4,
-        "orientation": "/"
-      },
-      {
-        "x": 0,
-        "y": 4,
-        "orientation": "/"
-      },
-      {
-        "x": 0,
-        "y": 5,
-        "orientation": "\\"
-      },
-      {
-        "x": 5,
-        "y": 5,
-        "orientation": "/"
       }
     ]
   },
@@ -3057,88 +3187,46 @@ export const ROTATION: Board[] = [
     "date": "2027-01-20",
     "gameNumber": 46,
     "dayInCycle": 45,
-    "difficulty": "wild",
+    "difficulty": "calm",
     "sources": [
       {
         "x": 0,
-        "y": 5,
+        "y": 2,
         "dir": "right",
         "color": "amber"
-      },
-      {
-        "x": 4,
-        "y": 0,
-        "dir": "down",
-        "color": "cyan"
       }
     ],
     "crystals": [
       {
-        "x": 1,
-        "y": 4,
+        "x": 4,
+        "y": 2,
+        "color": "amber"
+      },
+      {
+        "x": 5,
+        "y": 1,
         "color": "amber"
       },
       {
         "x": 2,
-        "y": 1,
-        "color": "magenta"
-      },
-      {
-        "x": 2,
         "y": 0,
-        "color": "magenta"
+        "color": "amber"
       }
     ],
-    "blockers": [
-      {
-        "x": 5,
-        "y": 3
-      },
-      {
-        "x": 5,
-        "y": 2
-      },
-      {
-        "x": 5,
-        "y": 4
-      },
-      {
-        "x": 4,
-        "y": 4
-      }
-    ],
-    "splitter": {
-      "x": 1,
-      "y": 3
-    },
-    "filters": [
-      {
-        "x": 1,
-        "y": 2,
-        "color": "magenta"
-      }
-    ],
-    "inventory": 6,
-    "par": 4,
+    "blockers": [],
+    "splitter": undefined,
+    "filters": [],
+    "inventory": 5,
+    "par": 2,
     "optimal": [
       {
-        "x": 1,
-        "y": 0,
-        "orientation": "/"
-      },
-      {
-        "x": 3,
+        "x": 5,
         "y": 0,
         "orientation": "\\"
       },
       {
-        "x": 3,
-        "y": 1,
-        "orientation": "/"
-      },
-      {
-        "x": 1,
-        "y": 5,
+        "x": 5,
+        "y": 2,
         "orientation": "/"
       }
     ]
@@ -3147,50 +3235,36 @@ export const ROTATION: Board[] = [
     "date": "2027-01-21",
     "gameNumber": 47,
     "dayInCycle": 46,
-    "difficulty": "wild",
+    "difficulty": "brisk",
     "sources": [
       {
         "x": 0,
-        "y": 4,
+        "y": 3,
         "dir": "right",
         "color": "magenta"
-      },
-      {
-        "x": 0,
-        "y": 2,
-        "dir": "right",
-        "color": "cyan"
       }
     ],
     "crystals": [
       {
-        "x": 1,
+        "x": 4,
         "y": 3,
         "color": "magenta"
       },
       {
-        "x": 2,
-        "y": 0,
-        "color": "amber"
-      },
-      {
         "x": 3,
         "y": 2,
-        "color": "amber"
+        "color": "magenta"
+      },
+      {
+        "x": 2,
+        "y": 1,
+        "color": "magenta"
       }
     ],
     "blockers": [
       {
-        "x": 2,
-        "y": 1
-      },
-      {
-        "x": 1,
-        "y": 5
-      },
-      {
         "x": 3,
-        "y": 3
+        "y": 5
       },
       {
         "x": 4,
@@ -3199,42 +3273,26 @@ export const ROTATION: Board[] = [
     ],
     "splitter": {
       "x": 3,
-      "y": 1
+      "y": 3
     },
-    "filters": [
-      {
-        "x": 1,
-        "y": 0,
-        "color": "amber"
-      }
-    ],
-    "inventory": 7,
-    "par": 5,
+    "filters": [],
+    "inventory": 5,
+    "par": 3,
     "optimal": [
       {
-        "x": 1,
-        "y": 4,
+        "x": 2,
+        "y": 2,
+        "orientation": "\\"
+      },
+      {
+        "x": 5,
+        "y": 2,
+        "orientation": "\\"
+      },
+      {
+        "x": 5,
+        "y": 3,
         "orientation": "/"
-      },
-      {
-        "x": 1,
-        "y": 1,
-        "orientation": "\\"
-      },
-      {
-        "x": 0,
-        "y": 1,
-        "orientation": "\\"
-      },
-      {
-        "x": 0,
-        "y": 0,
-        "orientation": "/"
-      },
-      {
-        "x": 3,
-        "y": 0,
-        "orientation": "\\"
       }
     ]
   },
@@ -3337,89 +3395,52 @@ export const ROTATION: Board[] = [
     "date": "2027-01-23",
     "gameNumber": 49,
     "dayInCycle": 48,
-    "difficulty": "wild",
+    "difficulty": "calm",
     "sources": [
       {
-        "x": 1,
-        "y": 0,
-        "dir": "down",
-        "color": "amber"
-      },
-      {
-        "x": 5,
-        "y": 5,
-        "dir": "up",
-        "color": "cyan"
+        "x": 0,
+        "y": 1,
+        "dir": "right",
+        "color": "magenta"
       }
     ],
     "crystals": [
       {
-        "x": 0,
-        "y": 3,
-        "color": "amber"
-      },
-      {
         "x": 2,
-        "y": 5,
-        "color": "amber"
+        "y": 1,
+        "color": "magenta"
       },
       {
         "x": 4,
+        "y": 3,
+        "color": "magenta"
+      },
+      {
+        "x": 5,
         "y": 4,
         "color": "magenta"
       }
     ],
     "blockers": [
       {
-        "x": 2,
-        "y": 0
-      },
-      {
-        "x": 2,
-        "y": 1
-      },
-      {
-        "x": 5,
-        "y": 1
-      },
-      {
-        "x": 0,
+        "x": 4,
         "y": 0
       }
     ],
-    "splitter": {
-      "x": 3,
-      "y": 3
-    },
-    "filters": [
-      {
-        "x": 3,
-        "y": 5,
-        "color": "magenta"
-      }
-    ],
-    "inventory": 6,
-    "par": 4,
+    "splitter": undefined,
+    "filters": [],
+    "inventory": 5,
+    "par": 2,
     "optimal": [
       {
-        "x": 0,
+        "x": 4,
         "y": 1,
-        "orientation": "/"
-      },
-      {
-        "x": 1,
-        "y": 1,
-        "orientation": "/"
-      },
-      {
-        "x": 0,
-        "y": 5,
         "orientation": "\\"
       },
       {
         "x": 4,
-        "y": 5,
-        "orientation": "/"
+        "y": 4,
+        "orientation": "\\"
       }
     ]
   },
@@ -3427,19 +3448,13 @@ export const ROTATION: Board[] = [
     "date": "2027-01-24",
     "gameNumber": 50,
     "dayInCycle": 49,
-    "difficulty": "wild",
+    "difficulty": "brisk",
     "sources": [
       {
         "x": 0,
         "y": 4,
         "dir": "right",
         "color": "amber"
-      },
-      {
-        "x": 0,
-        "y": 1,
-        "dir": "right",
-        "color": "magenta"
       }
     ],
     "crystals": [
@@ -3456,36 +3471,25 @@ export const ROTATION: Board[] = [
       {
         "x": 1,
         "y": 5,
-        "color": "magenta"
+        "color": "cyan"
       }
     ],
     "blockers": [
       {
-        "x": 3,
-        "y": 4
-      },
-      {
         "x": 5,
-        "y": 3
-      },
-      {
-        "x": 2,
         "y": 0
       },
       {
-        "x": 4,
+        "x": 3,
         "y": 4
       }
     ],
-    "splitter": {
-      "x": 0,
-      "y": 5
-    },
+    "splitter": undefined,
     "filters": [
       {
         "x": 2,
         "y": 4,
-        "color": "magenta"
+        "color": "cyan"
       }
     ],
     "inventory": 6,
@@ -3493,12 +3497,12 @@ export const ROTATION: Board[] = [
     "optimal": [
       {
         "x": 1,
-        "y": 1,
+        "y": 0,
         "orientation": "/"
       },
       {
         "x": 2,
-        "y": 1,
+        "y": 0,
         "orientation": "\\"
       },
       {

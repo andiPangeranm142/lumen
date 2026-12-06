@@ -16,11 +16,15 @@ Tap **"Light it up"** once all 3 crystals are lit. The server re-runs the exact 
 
 ### Difficulty (50-day cycle, from 6 Dec 2026)
 
-| Days | Difficulty | Rules |
+The three bands interleave: Calm, Brisk, Wild, Calm, Brisk, Wild, and so on, by day in cycle mod 3. Every three-day stretch shows all three bands, so the judging window (9-16 Dec) sees every mechanic from day one.
+
+| Day in cycle | Difficulty | Rules |
 | --- | --- | --- |
-| 0–16 | **Calm** | 1 source, any color lights a crystal, 0–1 blockers, no splitter/filter |
-| 17–33 | **Brisk** | Color match, 1 splitter **or** 1 filter, 2 blockers |
-| 34–49 | **Wild** | 2 sources, color match, 1 splitter + 1–2 filters, 4 blockers |
+| 0 mod 3 (days 0, 3, 6, ...) | **Calm** | 1 source, any color lights a crystal, 0-1 blockers, no splitter/filter |
+| 1 mod 3 (days 1, 4, 7, ...) | **Brisk** | Color match, 1 splitter **or** 1 filter, 2 blockers |
+| 2 mod 3 (days 2, 5, 8, ...) | **Wild** | 2 sources, color match, 1 splitter + 1-2 filters, 4 blockers |
+
+Over the 50 days that is 17 Calm, 17 Brisk, 16 Wild.
 
 Then the cycle wraps: day 51 is Calm again.
 
